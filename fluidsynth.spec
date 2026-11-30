@@ -22,6 +22,7 @@ Source0:	%{name}-%{version}.tar.xz
 Patch0:	fluidsynth-2.6.2-fix-missing-header.patch
 BuildRequires:	cmake >= 3.13
 BuildRequires:	doxygen
+BuildRequires:	git
 BuildRequires:	ninja
 BuildRequires:	gomp-devel
 BuildRequires:	ladspa-devel
