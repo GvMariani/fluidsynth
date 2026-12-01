@@ -11,18 +11,17 @@
 
 Summary:	Real time, SoundFont-based synthesizer
 Name:	fluidsynth
-Version:	2.6.2
+Version:	2.6.3
 Release:	1
-License:	LGPL-2.0-or-later
+License:	LGPL-2.1-or-later
 Group:	Sound
 Url:	https://www.fluidsynth.org/
-# Sub-modules are a pain: make a tarball from the commit of 2.6.2 (5a170715828ab30dd1519e003f36bc00594468c1)
+# Sub-modules are a pain: make a tarball from the commit of 2.6.3 (5500b60788287ceb7297f628f75c488d2720f61a)
 #Source0:	https://github.com/FluidSynth/fluidsynth/archive/v%%{version}/%%{name}-%%{version}.tar.gz
 Source0:	%{name}-%{version}.tar.xz
-Patch0:	fluidsynth-2.6.2-fix-missing-header.patch
 BuildRequires:	cmake >= 3.13
 BuildRequires:	doxygen
-BuildRequires:	git
+#BuildRequires:	git
 BuildRequires:	ninja
 BuildRequires:	gomp-devel
 BuildRequires:	ladspa-devel
